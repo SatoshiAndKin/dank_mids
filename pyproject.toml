@@ -179,7 +179,7 @@ line_length = 100
 
 [tool.pytest.ini_options]
 testpaths = ["tests/unit", "tests/compiled_imports"]
-addopts = "--disable-plugin-autoload"
+addopts = "-x --disable-plugin-autoload"
 
 [tool.dank-mids.mypyc]
 targets = [
