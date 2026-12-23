@@ -124,7 +124,7 @@ jobs:
       - ci_changes
     runs-on: ${{ matrix.os }}
     strategy:
-      fail-fast: false
+      fail-fast: true
       matrix:
         os:
           - ubuntu-latest
