@@ -132,7 +132,7 @@ PyObject *CPyInit_dank_mids___ENVIRONMENT_VARIABLES(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___ENVIRONMENT_VARIABLES__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -860,7 +860,7 @@ CPyL11: ;
         CPy_AddTraceback("dank_mids/ENVIRONMENT_VARIABLES.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_ENVIRONMENT_VARIABLES___globals);
         goto CPyL312;
     }
-    cpy_r_r49 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r49 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r50 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids._envs' */
     cpy_r_r51 = CPyImport_ImportNative(cpy_r_r50, cpy_r_r41, cpy_r_r42, cpy_r_r43, cpy_r_r33, cpy_r_r34, cpy_r_r35, cpy_r_r48, cpy_r_r49, 0);
     CPy_DECREF(cpy_r_r48);
@@ -921,7 +921,7 @@ CPyL20: ;
         CPy_AddTraceback("dank_mids/ENVIRONMENT_VARIABLES.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_ENVIRONMENT_VARIABLES___globals);
         goto CPyL312;
     }
-    cpy_r_r76 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r76 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r77 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.logging' */
     cpy_r_r78 = CPyImport_ImportNative(cpy_r_r77, cpy_r_r68, cpy_r_r69, cpy_r_r70, cpy_r_r60, cpy_r_r61, cpy_r_r62, cpy_r_r75, cpy_r_r76, 0);
     CPy_DECREF(cpy_r_r75);
@@ -3462,7 +3462,7 @@ PyObject *CPyInit_dank_mids____batch(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids____batch__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -5446,7 +5446,7 @@ CPyL12: ;
         CPy_AddTraceback("dank_mids/_batch.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__batch___globals);
         goto CPyL61;
     }
-    cpy_r_r52 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r52 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r53 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids._tasks' */
     cpy_r_r54 = CPyImport_ImportNative(cpy_r_r53, cpy_r_r44, cpy_r_r45, cpy_r_r46, cpy_r_r36, cpy_r_r37, cpy_r_r38, cpy_r_r51, cpy_r_r52, 0);
     CPy_DECREF(cpy_r_r51);
@@ -5498,7 +5498,7 @@ CPyL20: ;
         CPy_AddTraceback("dank_mids/_batch.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__batch___globals);
         goto CPyL61;
     }
-    cpy_r_r74 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r74 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r75 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.helpers._codec' */
     cpy_r_r76 = CPyImport_ImportNative(cpy_r_r75, cpy_r_r66, cpy_r_r67, cpy_r_r68, cpy_r_r58, cpy_r_r59, cpy_r_r60, cpy_r_r73, cpy_r_r74, 0);
     CPy_DECREF(cpy_r_r73);
@@ -5550,7 +5550,7 @@ CPyL28: ;
         CPy_AddTraceback("dank_mids/_batch.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__batch___globals);
         goto CPyL61;
     }
-    cpy_r_r96 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r96 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r97 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.logging' */
     cpy_r_r98 = CPyImport_ImportNative(cpy_r_r97, cpy_r_r88, cpy_r_r89, cpy_r_r90, cpy_r_r80, cpy_r_r81, cpy_r_r82, cpy_r_r95, cpy_r_r96, 0);
     CPy_DECREF(cpy_r_r95);
@@ -5968,7 +5968,7 @@ PyObject *CPyInit_dank_mids____demo_mode(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids____demo_mode__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -6203,7 +6203,7 @@ CPyL9: ;
         CPy_AddTraceback("dank_mids/_demo_mode.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__demo_mode___globals);
         goto CPyL39;
     }
-    cpy_r_r33 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r33 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r34 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.ENVIRONMENT_VARIABLES' */
     cpy_r_r35 = CPyImport_ImportNative(cpy_r_r34, cpy_r_r25, cpy_r_r26, cpy_r_r27, cpy_r_r17, cpy_r_r18, cpy_r_r19, cpy_r_r32, cpy_r_r33, 0);
     CPy_DECREF(cpy_r_r32);
@@ -6253,7 +6253,7 @@ CPyL17: ;
         CPy_AddTraceback("dank_mids/_demo_mode.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__demo_mode___globals);
         goto CPyL39;
     }
-    cpy_r_r55 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r55 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r56 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.logging' */
     cpy_r_r57 = CPyImport_ImportNative(cpy_r_r56, cpy_r_r47, cpy_r_r48, cpy_r_r49, cpy_r_r39, cpy_r_r40, cpy_r_r41, cpy_r_r54, cpy_r_r55, 0);
     CPy_DECREF(cpy_r_r54);
@@ -6442,7 +6442,7 @@ PyObject *CPyInit_dank_mids____envs(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids____envs__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -6898,7 +6898,7 @@ PyObject *CPyInit_dank_mids____eth_utils(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids____eth_utils__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -10068,7 +10068,7 @@ PyObject *CPyInit_dank_mids____exceptions(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids____exceptions__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -11587,7 +11587,7 @@ CPyL11: ;
         CPy_AddTraceback("dank_mids/_exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__exceptions___globals);
         goto CPyL121;
     }
-    cpy_r_r47 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r47 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r48 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.logging' */
     cpy_r_r49 = CPyImport_ImportNative(cpy_r_r48, cpy_r_r39, cpy_r_r40, cpy_r_r41, cpy_r_r31, cpy_r_r32, cpy_r_r33, cpy_r_r46, cpy_r_r47, 0);
     CPy_DECREF(cpy_r_r46);
@@ -13029,7 +13029,7 @@ PyObject *CPyInit_dank_mids____tasks(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids____tasks__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -14859,7 +14859,7 @@ CPyL12: ;
         CPy_AddTraceback("dank_mids/_tasks.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__tasks___globals);
         goto CPyL49;
     }
-    cpy_r_r58 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r58 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r59 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.ENVIRONMENT_VARIABLES' */
     cpy_r_r60 = CPyImport_ImportNative(cpy_r_r59, cpy_r_r50, cpy_r_r51, cpy_r_r52, cpy_r_r42, cpy_r_r43, cpy_r_r44, cpy_r_r57, cpy_r_r58, 0);
     CPy_DECREF(cpy_r_r57);
@@ -14920,7 +14920,7 @@ CPyL21: ;
         CPy_AddTraceback("dank_mids/_tasks.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__tasks___globals);
         goto CPyL49;
     }
-    cpy_r_r85 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r85 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r86 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.logging' */
     cpy_r_r87 = CPyImport_ImportNative(cpy_r_r86, cpy_r_r77, cpy_r_r78, cpy_r_r79, cpy_r_r69, cpy_r_r70, cpy_r_r71, cpy_r_r84, cpy_r_r85, 0);
     CPy_DECREF(cpy_r_r84);
@@ -15461,7 +15461,7 @@ PyObject *CPyInit_dank_mids____uid(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids____uid__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -15800,7 +15800,7 @@ CPyL8: ;
         CPy_AddTraceback("dank_mids/_uid.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__uid___globals);
         goto CPyL21;
     }
-    cpy_r_r27 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r27 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r28 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.lock' */
     cpy_r_r29 = CPyImport_ImportNative(cpy_r_r28, cpy_r_r19, cpy_r_r20, cpy_r_r21, cpy_r_r11, cpy_r_r12, cpy_r_r13, cpy_r_r26, cpy_r_r27, 0);
     CPy_DECREF(cpy_r_r26);
@@ -15944,7 +15944,7 @@ PyObject *CPyInit_dank_mids____vendor___aiolimiter___src___aiolimiter(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 1;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids____vendor___aiolimiter___src___aiolimiter__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -16100,7 +16100,7 @@ CPyL8: ;
         CPy_AddTraceback("dank_mids/_vendor/aiolimiter/src/aiolimiter/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_aiolimiter___globals);
         goto CPyL20;
     }
-    cpy_r_r27 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r27 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r28 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids._vendor.aiolimiter.src.aiolimiter.leakybucket' */
     cpy_r_r29 = CPyImport_ImportNative(cpy_r_r28, cpy_r_r19, cpy_r_r20, cpy_r_r21, cpy_r_r11, cpy_r_r12, cpy_r_r13, cpy_r_r26, cpy_r_r27, 0);
     CPy_DECREF(cpy_r_r26);
@@ -17367,7 +17367,7 @@ PyObject *CPyInit_dank_mids____vendor___aiolimiter___src___aiolimiter___leakybuc
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids____vendor___aiolimiter___src___aiolimiter___leakybucket__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -22582,7 +22582,7 @@ PyObject *CPyInit_dank_mids____web3___abi(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids____web3___abi__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -25973,7 +25973,7 @@ PyObject *CPyInit_dank_mids____web3___formatters(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids____web3___formatters__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -28265,7 +28265,7 @@ CPyL19: ;
         CPy_AddTraceback("dank_mids/_web3/formatters.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_formatters___globals);
         goto CPyL81;
     }
-    cpy_r_r83 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r83 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r84 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids._web3.abi' */
     cpy_r_r85 = CPyImport_ImportNative(cpy_r_r84, cpy_r_r75, cpy_r_r76, cpy_r_r77, cpy_r_r67, cpy_r_r68, cpy_r_r69, cpy_r_r82, cpy_r_r83, 0);
     CPy_DECREF(cpy_r_r82);
@@ -29408,7 +29408,7 @@ PyObject *CPyInit_dank_mids___brownie_patch(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 1;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___brownie_patch__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -30613,7 +30613,7 @@ CPyL3: ;
         CPy_AddTraceback("dank_mids/brownie_patch/__init__.py", "_load_types", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie_patch___globals);
         goto CPyL9;
     }
-    cpy_r_r17 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r17 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r18 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.brownie_patch.types' */
     cpy_r_r19 = CPyImport_ImportNative(cpy_r_r18, cpy_r_r9, cpy_r_r10, cpy_r_r11, cpy_r_r1, cpy_r_r2, cpy_r_r3, cpy_r_r16, cpy_r_r17, 0);
     CPy_DECREF(cpy_r_r16);
@@ -31204,7 +31204,7 @@ CPyL10: ;
         CPy_AddTraceback("dank_mids/brownie_patch/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie_patch___globals);
         goto CPyL67;
     }
-    cpy_r_r37 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r37 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r38 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.helpers' */
     cpy_r_r39 = CPyImport_ImportNative(cpy_r_r38, cpy_r_r29, cpy_r_r30, cpy_r_r31, cpy_r_r21, cpy_r_r22, cpy_r_r23, cpy_r_r36, cpy_r_r37, 1);
     CPy_DECREF(cpy_r_r36);
@@ -32106,7 +32106,7 @@ PyObject *CPyInit_dank_mids___brownie_patch____abi(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___brownie_patch____abi__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -33579,7 +33579,7 @@ CPyL14: ;
         CPy_AddTraceback("dank_mids/brownie_patch/_abi.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__abi___globals);
         goto CPyL56;
     }
-    cpy_r_r57 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r57 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r58 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.helpers.hashing' */
     cpy_r_r59 = CPyImport_ImportNative(cpy_r_r58, cpy_r_r49, cpy_r_r50, cpy_r_r51, cpy_r_r41, cpy_r_r42, cpy_r_r43, cpy_r_r56, cpy_r_r57, 0);
     CPy_DECREF(cpy_r_r56);
@@ -35874,7 +35874,7 @@ PyObject *CPyInit_dank_mids___brownie_patch___call(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___brownie_patch___call__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -49134,7 +49134,7 @@ CPyL26: ;
         CPy_AddTraceback("dank_mids/brownie_patch/call.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_call___globals);
         goto CPyL221;
     }
-    cpy_r_r134 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r134 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r135 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.ENVIRONMENT_VARIABLES' */
     cpy_r_r136 = CPyImport_ImportNative(cpy_r_r135, cpy_r_r126, cpy_r_r127, cpy_r_r128, cpy_r_r118, cpy_r_r119, cpy_r_r120, cpy_r_r133, cpy_r_r134, 0);
     CPy_DECREF(cpy_r_r133);
@@ -49217,7 +49217,7 @@ CPyL37: ;
         CPy_AddTraceback("dank_mids/brownie_patch/call.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_call___globals);
         goto CPyL221;
     }
-    cpy_r_r171 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r171 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r172 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.helpers.lru_cache' */
     cpy_r_r173 = CPyImport_ImportNative(cpy_r_r172, cpy_r_r163, cpy_r_r164, cpy_r_r165, cpy_r_r155, cpy_r_r156, cpy_r_r157, cpy_r_r170, cpy_r_r171, 0);
     CPy_DECREF(cpy_r_r170);
@@ -49269,7 +49269,7 @@ CPyL45: ;
         CPy_AddTraceback("dank_mids/brownie_patch/call.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_call___globals);
         goto CPyL221;
     }
-    cpy_r_r193 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r193 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r194 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.logging' */
     cpy_r_r195 = CPyImport_ImportNative(cpy_r_r194, cpy_r_r185, cpy_r_r186, cpy_r_r187, cpy_r_r177, cpy_r_r178, cpy_r_r179, cpy_r_r192, cpy_r_r193, 0);
     CPy_DECREF(cpy_r_r192);
@@ -51471,7 +51471,7 @@ PyObject *CPyInit_dank_mids___brownie_patch___overloaded(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___brownie_patch___overloaded__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -53771,7 +53771,7 @@ CPyL13: ;
         CPy_AddTraceback("dank_mids/brownie_patch/overloaded.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_overloaded___globals);
         goto CPyL20;
     }
-    cpy_r_r52 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r52 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r53 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.brownie_patch.call' */
     cpy_r_r54 = CPyImport_ImportNative(cpy_r_r53, cpy_r_r44, cpy_r_r45, cpy_r_r46, cpy_r_r36, cpy_r_r37, cpy_r_r38, cpy_r_r51, cpy_r_r52, 0);
     CPy_DECREF(cpy_r_r51);
@@ -54346,7 +54346,7 @@ PyObject *CPyInit_dank_mids___brownie_patch___types(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___brownie_patch___types__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -57148,7 +57148,7 @@ PyObject *CPyInit_dank_mids___constants(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___constants__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -61073,7 +61073,7 @@ PyObject *CPyInit_dank_mids___controller(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___controller__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -77426,7 +77426,7 @@ CPyL23: ;
         CPy_AddTraceback("dank_mids/controller.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_controller___globals);
         goto CPyL172;
     }
-    cpy_r_r109 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r109 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r110 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.ENVIRONMENT_VARIABLES' */
     cpy_r_r111 = CPyImport_ImportNative(cpy_r_r110, cpy_r_r101, cpy_r_r102, cpy_r_r103, cpy_r_r93, cpy_r_r94, cpy_r_r95, cpy_r_r108, cpy_r_r109, 0);
     CPy_DECREF(cpy_r_r108);
@@ -77487,7 +77487,7 @@ CPyL32: ;
         CPy_AddTraceback("dank_mids/controller.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_controller___globals);
         goto CPyL172;
     }
-    cpy_r_r136 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r136 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r137 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids._batch' */
     cpy_r_r138 = CPyImport_ImportNative(cpy_r_r137, cpy_r_r128, cpy_r_r129, cpy_r_r130, cpy_r_r120, cpy_r_r121, cpy_r_r122, cpy_r_r135, cpy_r_r136, 0);
     CPy_DECREF(cpy_r_r135);
@@ -77550,7 +77550,7 @@ CPyL41: ;
         CPy_AddTraceback("dank_mids/controller.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_controller___globals);
         goto CPyL172;
     }
-    cpy_r_r163 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r163 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r164 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids._demo_mode' */
     cpy_r_r165 = CPyImport_ImportNative(cpy_r_r164, cpy_r_r155, cpy_r_r156, cpy_r_r157, cpy_r_r147, cpy_r_r148, cpy_r_r149, cpy_r_r162, cpy_r_r163, 0);
     CPy_DECREF(cpy_r_r162);
@@ -77602,7 +77602,7 @@ CPyL49: ;
         CPy_AddTraceback("dank_mids/controller.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_controller___globals);
         goto CPyL172;
     }
-    cpy_r_r185 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r185 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r186 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids._exceptions' */
     cpy_r_r187 = CPyImport_ImportNative(cpy_r_r186, cpy_r_r177, cpy_r_r178, cpy_r_r179, cpy_r_r169, cpy_r_r170, cpy_r_r171, cpy_r_r184, cpy_r_r185, 0);
     CPy_DECREF(cpy_r_r184);
@@ -77665,7 +77665,7 @@ CPyL58: ;
         CPy_AddTraceback("dank_mids/controller.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_controller___globals);
         goto CPyL172;
     }
-    cpy_r_r212 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r212 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r213 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids._tasks' */
     cpy_r_r214 = CPyImport_ImportNative(cpy_r_r213, cpy_r_r204, cpy_r_r205, cpy_r_r206, cpy_r_r196, cpy_r_r197, cpy_r_r198, cpy_r_r211, cpy_r_r212, 0);
     CPy_DECREF(cpy_r_r211);
@@ -77717,7 +77717,7 @@ CPyL66: ;
         CPy_AddTraceback("dank_mids/controller.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_controller___globals);
         goto CPyL172;
     }
-    cpy_r_r234 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r234 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r235 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids._uid' */
     cpy_r_r236 = CPyImport_ImportNative(cpy_r_r235, cpy_r_r226, cpy_r_r227, cpy_r_r228, cpy_r_r218, cpy_r_r219, cpy_r_r220, cpy_r_r233, cpy_r_r234, 0);
     CPy_DECREF(cpy_r_r233);
@@ -77780,7 +77780,7 @@ CPyL75: ;
         CPy_AddTraceback("dank_mids/controller.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_controller___globals);
         goto CPyL172;
     }
-    cpy_r_r261 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r261 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r262 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.helpers._codec' */
     cpy_r_r263 = CPyImport_ImportNative(cpy_r_r262, cpy_r_r253, cpy_r_r254, cpy_r_r255, cpy_r_r245, cpy_r_r246, cpy_r_r247, cpy_r_r260, cpy_r_r261, 0);
     CPy_DECREF(cpy_r_r260);
@@ -77832,7 +77832,7 @@ CPyL83: ;
         CPy_AddTraceback("dank_mids/controller.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_controller___globals);
         goto CPyL172;
     }
-    cpy_r_r283 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r283 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r284 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.helpers._errors' */
     cpy_r_r285 = CPyImport_ImportNative(cpy_r_r284, cpy_r_r275, cpy_r_r276, cpy_r_r277, cpy_r_r267, cpy_r_r268, cpy_r_r269, cpy_r_r282, cpy_r_r283, 0);
     CPy_DECREF(cpy_r_r282);
@@ -77906,7 +77906,7 @@ CPyL93: ;
         CPy_AddTraceback("dank_mids/controller.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_controller___globals);
         goto CPyL172;
     }
-    cpy_r_r315 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r315 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r316 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.helpers._rate_limit' */
     cpy_r_r317 = CPyImport_ImportNative(cpy_r_r316, cpy_r_r307, cpy_r_r308, cpy_r_r309, cpy_r_r299, cpy_r_r300, cpy_r_r301, cpy_r_r314, cpy_r_r315, 0);
     CPy_DECREF(cpy_r_r314);
@@ -77958,7 +77958,7 @@ CPyL101: ;
         CPy_AddTraceback("dank_mids/controller.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_controller___globals);
         goto CPyL172;
     }
-    cpy_r_r337 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r337 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r338 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.helpers._requester' */
     cpy_r_r339 = CPyImport_ImportNative(cpy_r_r338, cpy_r_r329, cpy_r_r330, cpy_r_r331, cpy_r_r321, cpy_r_r322, cpy_r_r323, cpy_r_r336, cpy_r_r337, 0);
     CPy_DECREF(cpy_r_r336);
@@ -78010,7 +78010,7 @@ CPyL109: ;
         CPy_AddTraceback("dank_mids/controller.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_controller___globals);
         goto CPyL172;
     }
-    cpy_r_r359 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r359 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r360 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.lock' */
     cpy_r_r361 = CPyImport_ImportNative(cpy_r_r360, cpy_r_r351, cpy_r_r352, cpy_r_r353, cpy_r_r343, cpy_r_r344, cpy_r_r345, cpy_r_r358, cpy_r_r359, 0);
     CPy_DECREF(cpy_r_r358);
@@ -78062,7 +78062,7 @@ CPyL117: ;
         CPy_AddTraceback("dank_mids/controller.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_controller___globals);
         goto CPyL172;
     }
-    cpy_r_r381 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r381 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r382 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.logging' */
     cpy_r_r383 = CPyImport_ImportNative(cpy_r_r382, cpy_r_r373, cpy_r_r374, cpy_r_r375, cpy_r_r365, cpy_r_r366, cpy_r_r367, cpy_r_r380, cpy_r_r381, 0);
     CPy_DECREF(cpy_r_r380);
@@ -78622,7 +78622,7 @@ PyObject *CPyInit_dank_mids___helpers(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 1;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___helpers__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -79717,7 +79717,7 @@ PyObject *CPyInit_dank_mids___helpers____codec(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___helpers____codec__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -83359,7 +83359,7 @@ PyObject *CPyInit_dank_mids___helpers____controllers(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___helpers____controllers__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -83550,7 +83550,7 @@ CPyL13: ;
         CPy_AddTraceback("dank_mids/helpers/_controllers.py", "get_controller_for_async_w3", DIFFCHECK_PLACEHOLDER, CPyStatic__controllers___globals);
         goto CPyL30;
     }
-    cpy_r_r27 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r27 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r28 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.controller' */
     cpy_r_r29 = CPyImport_ImportNative(cpy_r_r28, cpy_r_r19, cpy_r_r20, cpy_r_r21, cpy_r_r11, cpy_r_r12, cpy_r_r13, cpy_r_r26, cpy_r_r27, 0);
     CPy_DECREF(cpy_r_r26);
@@ -83955,7 +83955,7 @@ PyObject *CPyInit_dank_mids___helpers____errors(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___helpers____errors__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -85721,7 +85721,7 @@ CPyL12: ;
         CPy_AddTraceback("dank_mids/helpers/_errors.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__errors___globals);
         goto CPyL104;
     }
-    cpy_r_r48 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r48 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r49 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.ENVIRONMENT_VARIABLES' */
     cpy_r_r50 = CPyImport_ImportNative(cpy_r_r49, cpy_r_r40, cpy_r_r41, cpy_r_r42, cpy_r_r32, cpy_r_r33, cpy_r_r34, cpy_r_r47, cpy_r_r48, 0);
     CPy_DECREF(cpy_r_r47);
@@ -85772,7 +85772,7 @@ CPyL20: ;
         CPy_AddTraceback("dank_mids/helpers/_errors.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__errors___globals);
         goto CPyL104;
     }
-    cpy_r_r71 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r71 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r72 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.constants' */
     cpy_r_r73 = CPyImport_ImportNative(cpy_r_r72, cpy_r_r63, cpy_r_r64, cpy_r_r65, cpy_r_r55, cpy_r_r56, cpy_r_r57, cpy_r_r70, cpy_r_r71, 0);
     CPy_DECREF(cpy_r_r70);
@@ -85822,7 +85822,7 @@ CPyL28: ;
         CPy_AddTraceback("dank_mids/helpers/_errors.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__errors___globals);
         goto CPyL104;
     }
-    cpy_r_r93 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r93 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r94 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids._exceptions' */
     cpy_r_r95 = CPyImport_ImportNative(cpy_r_r94, cpy_r_r85, cpy_r_r86, cpy_r_r87, cpy_r_r77, cpy_r_r78, cpy_r_r79, cpy_r_r92, cpy_r_r93, 0);
     CPy_DECREF(cpy_r_r92);
@@ -85874,7 +85874,7 @@ CPyL36: ;
         CPy_AddTraceback("dank_mids/helpers/_errors.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__errors___globals);
         goto CPyL104;
     }
-    cpy_r_r115 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r115 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r116 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.constants' */
     cpy_r_r117 = CPyImport_ImportNative(cpy_r_r116, cpy_r_r107, cpy_r_r108, cpy_r_r109, cpy_r_r99, cpy_r_r100, cpy_r_r101, cpy_r_r114, cpy_r_r115, 0);
     CPy_DECREF(cpy_r_r114);
@@ -85926,7 +85926,7 @@ CPyL44: ;
         CPy_AddTraceback("dank_mids/helpers/_errors.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__errors___globals);
         goto CPyL104;
     }
-    cpy_r_r137 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r137 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r138 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.logging' */
     cpy_r_r139 = CPyImport_ImportNative(cpy_r_r138, cpy_r_r129, cpy_r_r130, cpy_r_r131, cpy_r_r121, cpy_r_r122, cpy_r_r123, cpy_r_r136, cpy_r_r137, 0);
     CPy_DECREF(cpy_r_r136);
@@ -86789,7 +86789,7 @@ PyObject *CPyInit_dank_mids___helpers____gather(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___helpers____gather__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -89401,7 +89401,7 @@ CPyL11: ;
         CPy_AddTraceback("dank_mids/helpers/_gather.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__gather___globals);
         goto CPyL36;
     }
-    cpy_r_r52 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r52 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r53 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.logging' */
     cpy_r_r54 = CPyImport_ImportNative(cpy_r_r53, cpy_r_r44, cpy_r_r45, cpy_r_r46, cpy_r_r36, cpy_r_r37, cpy_r_r38, cpy_r_r51, cpy_r_r52, 0);
     CPy_DECREF(cpy_r_r51);
@@ -91801,7 +91801,7 @@ PyObject *CPyInit_dank_mids___helpers____rate_limit(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___helpers____rate_limit__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -97179,7 +97179,7 @@ CPyL11: ;
         CPy_AddTraceback("dank_mids/helpers/_rate_limit.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__rate_limit___globals);
         goto CPyL71;
     }
-    cpy_r_r54 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r54 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r55 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.ENVIRONMENT_VARIABLES' */
     cpy_r_r56 = CPyImport_ImportNative(cpy_r_r55, cpy_r_r46, cpy_r_r47, cpy_r_r48, cpy_r_r38, cpy_r_r39, cpy_r_r40, cpy_r_r53, cpy_r_r54, 0);
     CPy_DECREF(cpy_r_r53);
@@ -97229,7 +97229,7 @@ CPyL19: ;
         CPy_AddTraceback("dank_mids/helpers/_rate_limit.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__rate_limit___globals);
         goto CPyL71;
     }
-    cpy_r_r76 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r76 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r77 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids._tasks' */
     cpy_r_r78 = CPyImport_ImportNative(cpy_r_r77, cpy_r_r68, cpy_r_r69, cpy_r_r70, cpy_r_r60, cpy_r_r61, cpy_r_r62, cpy_r_r75, cpy_r_r76, 0);
     CPy_DECREF(cpy_r_r75);
@@ -97281,7 +97281,7 @@ CPyL27: ;
         CPy_AddTraceback("dank_mids/helpers/_rate_limit.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__rate_limit___globals);
         goto CPyL71;
     }
-    cpy_r_r98 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r98 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r99 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids._vendor.aiolimiter.src.aiolimiter' */
     cpy_r_r100 = CPyImport_ImportNative(cpy_r_r99, cpy_r_r90, cpy_r_r91, cpy_r_r92, cpy_r_r82, cpy_r_r83, cpy_r_r84, cpy_r_r97, cpy_r_r98, 1);
     CPy_DECREF(cpy_r_r97);
@@ -97333,7 +97333,7 @@ CPyL35: ;
         CPy_AddTraceback("dank_mids/helpers/_rate_limit.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__rate_limit___globals);
         goto CPyL71;
     }
-    cpy_r_r120 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r120 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r121 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.helpers._requester' */
     cpy_r_r122 = CPyImport_ImportNative(cpy_r_r121, cpy_r_r112, cpy_r_r113, cpy_r_r114, cpy_r_r104, cpy_r_r105, cpy_r_r106, cpy_r_r119, cpy_r_r120, 0);
     CPy_DECREF(cpy_r_r119);
@@ -97385,7 +97385,7 @@ CPyL43: ;
         CPy_AddTraceback("dank_mids/helpers/_rate_limit.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__rate_limit___globals);
         goto CPyL71;
     }
-    cpy_r_r142 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r142 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r143 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.logging' */
     cpy_r_r144 = CPyImport_ImportNative(cpy_r_r143, cpy_r_r134, cpy_r_r135, cpy_r_r136, cpy_r_r126, cpy_r_r127, cpy_r_r128, cpy_r_r141, cpy_r_r142, 0);
     CPy_DECREF(cpy_r_r141);
@@ -100633,7 +100633,7 @@ PyObject *CPyInit_dank_mids___helpers____requester(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___helpers____requester__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -107322,7 +107322,7 @@ CPyL14: ;
         CPy_AddTraceback("dank_mids/helpers/_requester.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__requester___globals);
         goto CPyL75;
     }
-    cpy_r_r65 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r65 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r66 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.ENVIRONMENT_VARIABLES' */
     cpy_r_r67 = CPyImport_ImportNative(cpy_r_r66, cpy_r_r57, cpy_r_r58, cpy_r_r59, cpy_r_r49, cpy_r_r50, cpy_r_r51, cpy_r_r64, cpy_r_r65, 0);
     CPy_DECREF(cpy_r_r64);
@@ -108319,7 +108319,7 @@ PyObject *CPyInit_dank_mids___helpers____retry_mechanics(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___helpers____retry_mechanics__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -110824,7 +110824,7 @@ PyObject *CPyInit_dank_mids___helpers____weaklist(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___helpers____weaklist__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -112816,7 +112816,7 @@ PyObject *CPyInit_dank_mids___helpers___batch_size(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___helpers___batch_size__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -113049,7 +113049,7 @@ CPyL8: ;
         CPy_AddTraceback("dank_mids/helpers/batch_size.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_batch_size___globals);
         goto CPyL16;
     }
-    cpy_r_r27 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r27 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r28 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.logging' */
     cpy_r_r29 = CPyImport_ImportNative(cpy_r_r28, cpy_r_r19, cpy_r_r20, cpy_r_r21, cpy_r_r11, cpy_r_r12, cpy_r_r13, cpy_r_r26, cpy_r_r27, 0);
     CPy_DECREF(cpy_r_r26);
@@ -115069,7 +115069,7 @@ PyObject *CPyInit_dank_mids___helpers___hashing(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___helpers___hashing__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -120738,7 +120738,7 @@ PyObject *CPyInit_dank_mids___helpers___lru_cache(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___helpers___lru_cache__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -121692,7 +121692,7 @@ PyObject *CPyInit_dank_mids___helpers___method(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___helpers___method__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -122053,7 +122053,7 @@ CPyL8: ;
         CPy_AddTraceback("dank_mids/helpers/method.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_method___globals);
         goto CPyL23;
     }
-    cpy_r_r27 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r27 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r28 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.helpers.lru_cache' */
     cpy_r_r29 = CPyImport_ImportNative(cpy_r_r28, cpy_r_r19, cpy_r_r20, cpy_r_r21, cpy_r_r11, cpy_r_r12, cpy_r_r13, cpy_r_r26, cpy_r_r27, 0);
     CPy_DECREF(cpy_r_r26);
@@ -123487,7 +123487,7 @@ PyObject *CPyInit_dank_mids___lock(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___lock__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -128103,7 +128103,7 @@ CPyL13: ;
         CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
         goto CPyL53;
     }
-    cpy_r_r59 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r59 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r60 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.logging' */
     cpy_r_r61 = CPyImport_ImportNative(cpy_r_r60, cpy_r_r51, cpy_r_r52, cpy_r_r53, cpy_r_r43, cpy_r_r44, cpy_r_r45, cpy_r_r58, cpy_r_r59, 0);
     CPy_DECREF(cpy_r_r58);
@@ -129191,7 +129191,7 @@ PyObject *CPyInit_dank_mids___logging(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___logging__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -136712,7 +136712,7 @@ PyObject *CPyInit_dank_mids___middleware(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___middleware__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -137978,7 +137978,7 @@ CPyL12: ;
         CPy_AddTraceback("dank_mids/middleware.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_middleware___globals);
         goto CPyL65;
     }
-    cpy_r_r47 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r47 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r48 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.helpers._controllers' */
     cpy_r_r49 = CPyImport_ImportNative(cpy_r_r48, cpy_r_r39, cpy_r_r40, cpy_r_r41, cpy_r_r31, cpy_r_r32, cpy_r_r33, cpy_r_r46, cpy_r_r47, 0);
     CPy_DECREF(cpy_r_r46);
@@ -138030,7 +138030,7 @@ CPyL20: ;
         CPy_AddTraceback("dank_mids/middleware.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_middleware___globals);
         goto CPyL65;
     }
-    cpy_r_r69 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r69 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r70 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.logging' */
     cpy_r_r71 = CPyImport_ImportNative(cpy_r_r70, cpy_r_r61, cpy_r_r62, cpy_r_r63, cpy_r_r53, cpy_r_r54, cpy_r_r55, cpy_r_r68, cpy_r_r69, 0);
     CPy_DECREF(cpy_r_r68);
@@ -140386,7 +140386,7 @@ PyObject *CPyInit_dank_mids___stats(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 1;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___stats__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -146111,7 +146111,7 @@ CPyL20: ;
         CPy_AddTraceback("dank_mids/stats/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_stats___globals);
         goto CPyL116;
     }
-    cpy_r_r98 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r98 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r99 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.ENVIRONMENT_VARIABLES' */
     cpy_r_r100 = CPyImport_ImportNative(cpy_r_r99, cpy_r_r90, cpy_r_r91, cpy_r_r92, cpy_r_r82, cpy_r_r83, cpy_r_r84, cpy_r_r97, cpy_r_r98, 0);
     CPy_DECREF(cpy_r_r97);
@@ -146161,7 +146161,7 @@ CPyL28: ;
         CPy_AddTraceback("dank_mids/stats/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_stats___globals);
         goto CPyL116;
     }
-    cpy_r_r120 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r120 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r121 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.logging' */
     cpy_r_r122 = CPyImport_ImportNative(cpy_r_r121, cpy_r_r112, cpy_r_r113, cpy_r_r114, cpy_r_r104, cpy_r_r105, cpy_r_r106, cpy_r_r119, cpy_r_r120, 0);
     CPy_DECREF(cpy_r_r119);
@@ -146224,7 +146224,7 @@ CPyL37: ;
         CPy_AddTraceback("dank_mids/stats/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_stats___globals);
         goto CPyL116;
     }
-    cpy_r_r147 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r147 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r148 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.stats._float_moving_average' */
     cpy_r_r149 = CPyImport_ImportNative(cpy_r_r148, cpy_r_r139, cpy_r_r140, cpy_r_r141, cpy_r_r131, cpy_r_r132, cpy_r_r133, cpy_r_r146, cpy_r_r147, 0);
     CPy_DECREF(cpy_r_r146);
@@ -147682,7 +147682,7 @@ PyObject *CPyInit_dank_mids___stats____float_moving_average(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_dank_mids___stats____float_moving_average__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -150327,10 +150327,11 @@ PyObject *CPyStatics[DIFFCHECK_PLACEHOLDER];
 const char * const CPyLit_Str[] = {
     "\a\bbuiltins\rStreamHandler\alogging\005Final\006typing\006a_sync\ntyped_envs",
     "\003\"dank_mids/ENVIRONMENT_VARIABLES.py\b<module>\030AsyncProcessPoolExecutor",
-    "\004\017dank_mids._envs\020dank_mids__mypyc\b__file__\026.cpython-313-darwin.so",
-    "\005\005_envs\rOperationMode\017dank_mids._mode\021dank_mids.logging\004INFO",
-    "\004\fget_c_logger\016BlockSemaphore\024dank_mids.semaphores\016dank_mids.envs",
-    "\005\006logger\bdisabled\vhasHandlers\naddHandler\bsetLevel",
+    "\003\017dank_mids._envs\020dank_mids__mypyc\b__file__",
+    "\004 .cpython-313-x86_64-linux-gnu.so\005_envs\rOperationMode\017dank_mids._mode",
+    "\004\021dank_mids.logging\004INFO\fget_c_logger\016BlockSemaphore",
+    "\005\024dank_mids.semaphores\016dank_mids.envs\006logger\bdisabled\vhasHandlers",
+    "\002\naddHandler\bsetLevel",
     "\001kFor your information, you can tweak your configuration for optimal performance using any of the envs below:",
     "\005\016OPERATION_MODE\006infura\adefault\averbose\022MAX_MULTICALL_SIZE",
     "\003\026MAX_JSONRPC_BATCH_SIZE\023REQUESTS_PER_SECOND\027MIN_REQUESTS_PER_SECOND",
