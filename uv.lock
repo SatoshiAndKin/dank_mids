@@ -851,7 +851,7 @@ requires-dist = [
     { name = "certifi", specifier = ">=2026.10.19" },
     { name = "eth-retry", specifier = ">=0.3.6,<1" },
     { name = "eth-typing", specifier = ">=4.2.0" },
-    { name = "evmspec", git = "https://github.com/SatoshiAndKin/evmspec.git?rev=ffd7e2cc096bbfa79dd15d0f0ee0c65f0382c303" },
+    { name = "evmspec", git = "https://github.com/SatoshiAndKin/evmspec.git?rev=6b075d11b31d25ae85afb2867ac75be3657390fc" },
     { name = "ez-a-sync", specifier = ">=0.34.0,<0.35" },
     { name = "faster-eth-abi", specifier = ">=5.2.12" },
     { name = "faster-eth-utils", specifier = ">=5.3.11" },
@@ -1193,7 +1193,7 @@ wheels = [
 [[package]]
 name = "evmspec"
 version = "0.5.2"
-source = { git = "https://github.com/SatoshiAndKin/evmspec.git?rev=ffd7e2cc096bbfa79dd15d0f0ee0c65f0382c303#ffd7e2cc096bbfa79dd15d0f0ee0c65f0382c303" }
+source = { git = "https://github.com/SatoshiAndKin/evmspec.git?rev=6b075d11b31d25ae85afb2867ac75be3657390fc#6b075d11b31d25ae85afb2867ac75be3657390fc" }
 dependencies = [
     { name = "cachetools" },
     { name = "cchecksum" },

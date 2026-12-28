@@ -20,7 +20,7 @@ dependencies = [
   "cchecksum @ git+https://github.com/SatoshiAndKin/cchecksum.git@677d529145ed4429d7b4d9b753c268ad4029c0f1",
   "eth-retry>=0.3.6,<1",
   "eth-typing>=4.2.0",
-  "evmspec @ git+https://github.com/SatoshiAndKin/evmspec.git@ffd7e2cc096bbfa79dd15d0f0ee0c65f0382c303",
+  "evmspec @ git+https://github.com/SatoshiAndKin/evmspec.git@6b075d11b31d25ae85afb2867ac75be3657390fc",
   "ez-a-sync>=0.34.0,<0.35",
   "faster-eth-abi>=5.2.12",
   "faster-eth-utils>=5.3.11",
