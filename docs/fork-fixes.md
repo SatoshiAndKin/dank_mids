@@ -21,7 +21,7 @@ and the pinned aiolimiter submodule (`441d80fca626e1eab5bad63c19a32167a915cb19`)
 Weakly owned calls remain weakly owned. Empty batches/posts after collection or
 draining are expected. Generated artifacts come from upstream/CI, not local builds.
 The evmspec transaction repair remains pinned at
-`39f5ab5579f28d1eb95259b38d07feddd258fe5e`. It retains transaction timestamp
+`6d3ccd63e47a628048f59af1d96707ca348dac2d`. It retains transaction timestamp
 schemas and isolated native build repairs, uses canonical RPC string trace enums,
 and decodes block reward traces without invented transaction fields.
 
@@ -37,7 +37,7 @@ shutdown tests retain their assertions.
 
 ## Native checksum ownership
 
-Pin cchecksum to `fff7e1fe87f4679ec96de1cebb1cdd8f5e94be44`. Published
+Pin cchecksum 0.6.0 to `db250015a3592de0fb709cc1d8089b21cd9afb6b`. Published
 0.4.4 and 0.4.5 return a dangling pointer from their private address-normalization
 helper. A single scalar checksum fails under `PYTHONMALLOC=debug`; bulk strings
 share the same path. The repair returns owned bytes, preserving public checksums,
@@ -45,9 +45,7 @@ validation and ordering. Its regression compares native scalar/bulk results with
 eth-utils under concurrent calls and forced collection. All 22 upstream cases
 pass under the debug allocator after a fresh extension build. SDK unit/import
 matrices now also enable that allocator to make invalid lifetimes observable.
-The fork identifies this backport as 0.4.4+ownedbuffer1, preserving upstream
-ABI dependencies that require cchecksum 0.4.4. The 0.4.4 and 0.4.5 runtime
-sources match; the fork retains the current build compiler and packaging.
+Upstream 0.6.0 includes the ownership fix. The fork retains the regression tests.
 
 ## Build and verification changes
 

@@ -17,14 +17,14 @@ dependencies = [
   "multidict>=6.9.1,<7",
   "urllib3>=2.8.0,<3",
   "aiolimiter>=1.2,<1.3",
-  "cchecksum @ git+https://github.com/SatoshiAndKin/cchecksum.git@fff7e1fe87f4679ec96de1cebb1cdd8f5e94be44",
+  "cchecksum @ git+https://github.com/SatoshiAndKin/cchecksum.git@db250015a3592de0fb709cc1d8089b21cd9afb6b",
   "eth-retry>=0.3.6,<1",
   "eth-typing>=4.2.0",
-  "evmspec @ git+https://github.com/SatoshiAndKin/evmspec.git@39f5ab5579f28d1eb95259b38d07feddd258fe5e",
+  "evmspec @ git+https://github.com/SatoshiAndKin/evmspec.git@6d3ccd63e47a628048f59af1d96707ca348dac2d",
   "ez-a-sync>=0.34.0,<0.35",
-  "faster-eth-abi>=5.2.12",
-  "faster-eth-utils>=5.3.11",
-  "faster-hexbytes>1,<2",
+  "faster-eth-abi @ git+https://github.com/SatoshiAndKin/faster-eth-abi.git@52bc2ce2157f37fdfcecce03d9c274966a88cf59",
+  "faster-eth-utils @ git+https://github.com/SatoshiAndKin/faster-eth-utils.git@ad11b34f63b75347eb540e2da4e81c6762146f9b",
+  "faster-hexbytes @ git+https://github.com/SatoshiAndKin/faster-hexbytes.git@05566f64f6e5f77534299787b50a71d0ce2c3afd",
   "librt>=0.11,<1",
   "multicall>=0.6.2,<1",
   "typed-envs==0.2.4",
@@ -41,8 +41,8 @@ build = [
   "eth-retry==0.3.8",
   "eth-typing==5.2.1",
   "ez-a-sync==0.34.2",
-  "faster-eth-abi @ git+https://github.com/SatoshiAndKin/faster-eth-abi.git@104e73f3e3ce9136c0be0080795b4fd94a386a96",
-  "faster-hexbytes==1.3.10",
+  "faster-eth-abi @ git+https://github.com/SatoshiAndKin/faster-eth-abi.git@52bc2ce2157f37fdfcecce03d9c274966a88cf59",
+  "faster-hexbytes @ git+https://github.com/SatoshiAndKin/faster-hexbytes.git@05566f64f6e5f77534299787b50a71d0ce2c3afd",
   "mypy[mypyc] @ git+https://github.com/SatoshiAndKin/mypy.git@8cb38e466b1f48d2169575bb6095030c1a855368",
   "setuptools",
   "typed-envs==0.2.4",
@@ -51,7 +51,7 @@ build = [
   "urllib3>=2.8.0,<3",
 ]
 dev = [
-  "eth-brownie @ git+https://github.com/SatoshiAndKin/brownie.git@6b718824f70be82b5ea792153a85c22b3d9d2999",
+  "eth-brownie @ git+https://github.com/SatoshiAndKin/brownie.git@87083f05384be4412d81f2cbdb5fee9d78497af7",
   "importlib-resources>=6.4.0",
   "pytest==9.2.0",
   "pytest-asyncio-cooperative==0.40.0",
@@ -69,7 +69,7 @@ docs = { requires-python = ">=3.12" }
 [tool.uv]
 required-version = ">=0.11.0"
 override-dependencies = [
-  "faster-hexbytes==1.3.10",
+  "faster-hexbytes @ git+https://github.com/SatoshiAndKin/faster-hexbytes.git@05566f64f6e5f77534299787b50a71d0ce2c3afd",
   "aiohttp>=3.14.5,<4",
   "certifi>=2026.10.19",
   "multidict>=6.9.1,<7",
