@@ -66,19 +66,6 @@ def _jsonrpc_block(extra_data: str = "0x1234") -> dict[str, Any]:
     }
 
 
-class _NoopAsyncContext:
-    async def __aenter__(self) -> None:
-        return None
-
-    async def __aexit__(self, exc_type: Any, exc: Any, traceback: Any) -> None:
-        return None
-
-
-class _NoopSemaphores:
-    def __getitem__(self, block: Any) -> _NoopAsyncContext:
-        return _NoopAsyncContext()
-
-
 class _RecordingDirectController:
     def __init__(self, *responses: RPCResponse) -> None:
         self.responses = list(responses)
@@ -779,7 +766,6 @@ def test_controller_call_routes_eth_call_to_multicall_compatible_path(
         _install_inert_controller_init(monkeypatch)
         controller = controller_module.DankMiddlewareController(_async_w3())
         calls: list[tuple[Any, Any]] = []
-        controller.eth_call_semaphores = _NoopSemaphores()
 
         class FakeEthCall:
             def __init__(self, observed_controller: Any, params: Any) -> None:
@@ -818,8 +804,7 @@ def test_controller_call_routes_no_multicall_eth_call_to_rpc_request(
         _install_inert_controller_init(monkeypatch)
         controller = controller_module.DankMiddlewareController(_async_w3())
         calls: list[tuple[Any, RPCEndpoint, Any]] = []
-        controller.eth_call_semaphores = _NoopSemaphores()
-        controller.no_multicall = {OTHER_ACCOUNT}
+        controller.no_multicall.add(OTHER_ACCOUNT)
 
         class FakeRPCRequest:
             def __init__(self, observed_controller: Any, method: RPCEndpoint, params: Any) -> None:

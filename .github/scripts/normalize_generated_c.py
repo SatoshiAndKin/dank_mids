@@ -16,7 +16,8 @@ def normalize(source):
         r"\1DIFFCHECK_PLACEHOLDER\2",
         source,
     )
-    return re.sub(r"CPyStatics\[[0-9]+\]", "CPyStatics[DIFFCHECK_PLACEHOLDER]", source)
+    source = re.sub(r"CPyStatics\[[0-9]+\]", "CPyStatics[DIFFCHECK_PLACEHOLDER]", source)
+    return "\n".join(line.rstrip() for line in source.splitlines()) + "\n"
 
 
 if __name__ == "__main__":

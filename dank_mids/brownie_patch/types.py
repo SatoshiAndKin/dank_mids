@@ -3,6 +3,7 @@ from typing import Any, TypeVar, Union, final
 from brownie.network.contract import ContractCall, ContractTx, OverloadedMethod
 from brownie.typing import AccountsType
 from eth_typing import ChecksumAddress
+from mypy_extensions import mypyc_attr
 
 from dank_mids._block import StateBlockIdentifier
 from dank_mids.brownie_patch._method import _DankMethod, _DankMethodMixin, _EVMType
@@ -14,6 +15,7 @@ ContractMethod = Union[ContractCall, ContractTx, OverloadedMethod]
 
 
 @final
+@mypyc_attr(native_class=False)
 class DankContractCall(_DankMethod, ContractCall):  # type: ignore [misc]
     """
     A subclass of `brownie.network.contract.ContractCall` with async support via the `coroutine` method.
@@ -26,6 +28,7 @@ class DankContractCall(_DankMethod, ContractCall):  # type: ignore [misc]
 
 
 @final
+@mypyc_attr(native_class=False)
 class DankContractTx(_DankMethod, ContractTx):  # type: ignore [misc]
     """
     A subclass of `brownie.network.contract.ContractTx` with async support via the `coroutine` method.
@@ -42,6 +45,7 @@ _NonOverloaded = Union[DankContractCall, DankContractTx]
 
 
 @final
+@mypyc_attr(native_class=False)
 class DankOverloadedMethod(OverloadedMethod, _DankMethodMixin[_T]):  # type: ignore [misc]
     """
     A subclass of `brownie.network.contract.OverloadedMethod` with async support via the `coroutine` method.
