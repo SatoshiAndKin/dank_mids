@@ -36,7 +36,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Set up uv
-        uses: astral-sh/setup-uv@v8.3.2
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: true
       - name: Build sdist
@@ -94,11 +94,11 @@ jobs:
         with:
           python-version: "3.12"
       - name: Set up uv
-        uses: astral-sh/setup-uv@v8.3.2
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: true
       - name: Build wheels
-        uses: pypa/cibuildwheel@v4.1.0
+        uses: pypa/cibuildwheel@v4.4.0
         env:
           CIBW_SKIP: pp* *-musllinux_* *-win32
           CIBW_TEST_COMMAND: python -c "import os, pytest; os.chdir(r'{project}/tests/compiled_imports'); raise SystemExit(pytest.main())"
