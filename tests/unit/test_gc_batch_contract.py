@@ -393,7 +393,7 @@ def test_early_start_keeps_multicalls_alive_through_handoff_and_dispatches() -> 
             patch.object(type(batch), "start", patched_start),
             patch.object(type(batch), "get_response", patched_get_response),
         ):
-            controller.pending_eth_calls = {"latest": multicall}
+            controller.pending_eth_calls["latest"] = multicall
             del multicall
             controller.early_start()
             await asyncio.wait_for(dispatched.wait(), timeout=1)
@@ -717,13 +717,13 @@ def test_controller_has_pending_calls_ignores_stale_eth_entries() -> None:
         controller = _build_controller_for_early_start()
 
         stale_multicall = Multicall(controller, [], bid="mc-stale")
-        controller.pending_eth_calls = {"latest": stale_multicall}
+        controller.pending_eth_calls["latest"] = stale_multicall
         assert bool(controller.pending_eth_calls) is True
         assert controller.has_pending_calls is False
 
         live_call = _PendingEthCall()
         live_multicall = Multicall(controller, [live_call], bid="mc-live")
-        controller.pending_eth_calls = {"latest": live_multicall}
+        controller.pending_eth_calls["latest"] = live_multicall
         assert controller.has_pending_calls is True
 
     asyncio.run(run())
@@ -740,7 +740,7 @@ def test_request_gate_skips_execute_batch_for_stale_eth_entries() -> None:
 
         # Remove the queued request from controller state so only stale eth entries remain.
         controller.pending_rpc_calls = JSONRPCBatch(controller)
-        controller.pending_eth_calls = {"latest": Multicall(controller, [], bid="mc-stale")}
+        controller.pending_eth_calls["latest"] = Multicall(controller, [], bid="mc-stale")
         assert bool(controller.pending_eth_calls) is True
         assert controller.has_pending_calls is False
 

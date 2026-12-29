@@ -2,6 +2,7 @@ import re
 from typing import TYPE_CHECKING, Final, Union, final
 
 from aiohttp.client_exceptions import ClientResponseError
+from mypy_extensions import mypyc_attr
 
 from dank_mids.logging import get_c_logger
 
@@ -58,6 +59,7 @@ class ExceedsMaxBatchSize(BadResponse):
 
 
 @final
+@mypyc_attr(native_class=False)
 class DankMidsClientResponseError(ClientResponseError):  # type: ignore [misc]
     """A wrapper around the standard aiohttp ClientResponseError that attaches the request that generated the error."""
 
