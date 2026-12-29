@@ -898,7 +898,7 @@ build = [
     { name = "urllib3", specifier = ">=2.8.0,<3" },
 ]
 dev = [
-    { name = "eth-brownie", git = "https://github.com/SatoshiAndKin/brownie.git?rev=87083f05384be4412d81f2cbdb5fee9d78497af7" },
+    { name = "eth-brownie", git = "https://github.com/SatoshiAndKin/brownie.git?rev=2db7c61834f46f3ebb5c8db50d2462c6251981f8" },
     { name = "importlib-resources", specifier = ">=6.4.0" },
     { name = "pytest", specifier = "==9.2.0" },
     { name = "pytest-asyncio-cooperative", specifier = "==0.40.0" },
@@ -1001,7 +1001,7 @@ wheels = [
 [[package]]
 name = "eth-brownie"
 version = "1.22.2"
-source = { git = "https://github.com/SatoshiAndKin/brownie.git?rev=87083f05384be4412d81f2cbdb5fee9d78497af7#87083f05384be4412d81f2cbdb5fee9d78497af7" }
+source = { git = "https://github.com/SatoshiAndKin/brownie.git?rev=2db7c61834f46f3ebb5c8db50d2462c6251981f8#2db7c61834f46f3ebb5c8db50d2462c6251981f8" }
 dependencies = [
     { name = "aiohappyeyeballs" },
     { name = "aiohttp" },
