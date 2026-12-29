@@ -1208,7 +1208,7 @@ dependencies = [
     { name = "eth-typing" },
     { name = "evmspec" },
     { name = "ez-a-sync", version = "0.34.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.15'" },
-    { name = "ez-a-sync", version = "0.34.3.dev17", source = { git = "https://github.com/SatoshiAndKin/ez-a-sync.git?rev=77adafc9bee601a9fd6a63782465c62a6af97f2a#77adafc9bee601a9fd6a63782465c62a6af97f2a" }, marker = "python_full_version >= '3.15'" },
+    { name = "ez-a-sync", version = "0.34.3.dev18", source = { git = "https://github.com/SatoshiAndKin/ez-a-sync.git?rev=3bafd06937cce7e1150ad41baebbee7b6a9400ef#3bafd06937cce7e1150ad41baebbee7b6a9400ef" }, marker = "python_full_version >= '3.15'" },
     { name = "faster-eth-abi" },
     { name = "faster-eth-utils" },
     { name = "faster-hexbytes" },
@@ -1226,7 +1226,7 @@ build = [
     { name = "eth-retry" },
     { name = "eth-typing" },
     { name = "ez-a-sync", version = "0.34.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.15'" },
-    { name = "ez-a-sync", version = "0.34.3.dev17", source = { git = "https://github.com/SatoshiAndKin/ez-a-sync.git?rev=77adafc9bee601a9fd6a63782465c62a6af97f2a#77adafc9bee601a9fd6a63782465c62a6af97f2a" }, marker = "python_full_version >= '3.15'" },
+    { name = "ez-a-sync", version = "0.34.3.dev18", source = { git = "https://github.com/SatoshiAndKin/ez-a-sync.git?rev=3bafd06937cce7e1150ad41baebbee7b6a9400ef#3bafd06937cce7e1150ad41baebbee7b6a9400ef" }, marker = "python_full_version >= '3.15'" },
     { name = "faster-eth-abi" },
     { name = "faster-hexbytes" },
     { name = "mypy", extra = ["mypyc"] },
@@ -1256,7 +1256,7 @@ mypy = [
     { name = "eth-retry" },
     { name = "eth-typing" },
     { name = "ez-a-sync", version = "0.34.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.15'" },
-    { name = "ez-a-sync", version = "0.34.3.dev17", source = { git = "https://github.com/SatoshiAndKin/ez-a-sync.git?rev=77adafc9bee601a9fd6a63782465c62a6af97f2a#77adafc9bee601a9fd6a63782465c62a6af97f2a" }, marker = "python_full_version >= '3.15'" },
+    { name = "ez-a-sync", version = "0.34.3.dev18", source = { git = "https://github.com/SatoshiAndKin/ez-a-sync.git?rev=3bafd06937cce7e1150ad41baebbee7b6a9400ef#3bafd06937cce7e1150ad41baebbee7b6a9400ef" }, marker = "python_full_version >= '3.15'" },
     { name = "faster-eth-abi" },
     { name = "faster-hexbytes" },
     { name = "mypy", extra = ["mypyc"] },
@@ -1281,9 +1281,9 @@ requires-dist = [
     { name = "certifi", specifier = ">=2026.10.19" },
     { name = "eth-retry", specifier = ">=0.3.6,<1" },
     { name = "eth-typing", specifier = ">=4.2.0" },
-    { name = "evmspec", git = "https://github.com/SatoshiAndKin/evmspec.git?rev=9967da959239984e8e3526d9d1ed2676b19fcde3" },
+    { name = "evmspec", git = "https://github.com/SatoshiAndKin/evmspec.git?rev=51102da4b086adef09a76ab61c562ee6fdd81f7f" },
     { name = "ez-a-sync", marker = "python_full_version < '3.15'", specifier = ">=0.34.0,<0.35" },
-    { name = "ez-a-sync", marker = "python_full_version >= '3.15'", git = "https://github.com/SatoshiAndKin/ez-a-sync.git?rev=77adafc9bee601a9fd6a63782465c62a6af97f2a" },
+    { name = "ez-a-sync", marker = "python_full_version >= '3.15'", git = "https://github.com/SatoshiAndKin/ez-a-sync.git?rev=3bafd06937cce7e1150ad41baebbee7b6a9400ef" },
     { name = "faster-eth-abi", git = "https://github.com/SatoshiAndKin/faster-eth-abi.git?rev=52bc2ce2157f37fdfcecce03d9c274966a88cf59" },
     { name = "faster-eth-utils", git = "https://github.com/SatoshiAndKin/faster-eth-utils.git?rev=ad11b34f63b75347eb540e2da4e81c6762146f9b" },
     { name = "faster-hexbytes", git = "https://github.com/SatoshiAndKin/faster-hexbytes.git?rev=05566f64f6e5f77534299787b50a71d0ce2c3afd" },
@@ -1301,7 +1301,7 @@ build = [
     { name = "eth-retry", specifier = "==0.3.8" },
     { name = "eth-typing", specifier = "==5.2.1" },
     { name = "ez-a-sync", marker = "python_full_version < '3.15'", specifier = "==0.34.2" },
-    { name = "ez-a-sync", marker = "python_full_version >= '3.15'", git = "https://github.com/SatoshiAndKin/ez-a-sync.git?rev=77adafc9bee601a9fd6a63782465c62a6af97f2a" },
+    { name = "ez-a-sync", marker = "python_full_version >= '3.15'", git = "https://github.com/SatoshiAndKin/ez-a-sync.git?rev=3bafd06937cce7e1150ad41baebbee7b6a9400ef" },
     { name = "faster-eth-abi", git = "https://github.com/SatoshiAndKin/faster-eth-abi.git?rev=52bc2ce2157f37fdfcecce03d9c274966a88cf59" },
     { name = "faster-hexbytes", git = "https://github.com/SatoshiAndKin/faster-hexbytes.git?rev=05566f64f6e5f77534299787b50a71d0ce2c3afd" },
     { name = "mypy", extras = ["mypyc"], git = "https://github.com/SatoshiAndKin/mypy.git?rev=8cb38e466b1f48d2169575bb6095030c1a855368" },
@@ -1331,7 +1331,7 @@ mypy = [
     { name = "eth-retry", specifier = "==0.3.8" },
     { name = "eth-typing", specifier = "==5.2.1" },
     { name = "ez-a-sync", marker = "python_full_version < '3.15'", specifier = "==0.34.2" },
-    { name = "ez-a-sync", marker = "python_full_version >= '3.15'", git = "https://github.com/SatoshiAndKin/ez-a-sync.git?rev=77adafc9bee601a9fd6a63782465c62a6af97f2a" },
+    { name = "ez-a-sync", marker = "python_full_version >= '3.15'", git = "https://github.com/SatoshiAndKin/ez-a-sync.git?rev=3bafd06937cce7e1150ad41baebbee7b6a9400ef" },
     { name = "faster-eth-abi", git = "https://github.com/SatoshiAndKin/faster-eth-abi.git?rev=52bc2ce2157f37fdfcecce03d9c274966a88cf59" },
     { name = "faster-hexbytes", git = "https://github.com/SatoshiAndKin/faster-hexbytes.git?rev=05566f64f6e5f77534299787b50a71d0ce2c3afd" },
     { name = "mypy", extras = ["mypyc"], git = "https://github.com/SatoshiAndKin/mypy.git?rev=8cb38e466b1f48d2169575bb6095030c1a855368" },
@@ -1627,7 +1627,7 @@ wheels = [
 [[package]]
 name = "evmspec"
 version = "0.5.2"
-source = { git = "https://github.com/SatoshiAndKin/evmspec.git?rev=9967da959239984e8e3526d9d1ed2676b19fcde3#9967da959239984e8e3526d9d1ed2676b19fcde3" }
+source = { git = "https://github.com/SatoshiAndKin/evmspec.git?rev=51102da4b086adef09a76ab61c562ee6fdd81f7f#51102da4b086adef09a76ab61c562ee6fdd81f7f" }
 dependencies = [
     { name = "cachetools" },
     { name = "cchecksum" },
@@ -1721,8 +1721,8 @@ wheels = [
 
 [[package]]
 name = "ez-a-sync"
-version = "0.34.3.dev17"
-source = { git = "https://github.com/SatoshiAndKin/ez-a-sync.git?rev=77adafc9bee601a9fd6a63782465c62a6af97f2a#77adafc9bee601a9fd6a63782465c62a6af97f2a" }
+version = "0.34.3.dev18"
+source = { git = "https://github.com/SatoshiAndKin/ez-a-sync.git?rev=3bafd06937cce7e1150ad41baebbee7b6a9400ef#3bafd06937cce7e1150ad41baebbee7b6a9400ef" }
 resolution-markers = [
     "python_full_version >= '3.15'",
 ]
