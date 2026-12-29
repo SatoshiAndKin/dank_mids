@@ -67,28 +67,51 @@ def test_hash_identifiers_use_the_existing_admission_limit():
 def test_missing_or_mismatched_header_is_never_cached(monkeypatch, header, error):
     from unittest.mock import AsyncMock
 
+    from test_gc_batch_contract import _build_controller_for_early_start
+
     from dank_mids import _requests
-    from dank_mids._block import resolve_block_number
 
     async def check():
-        owner = object()
+        owner = _build_controller_for_early_start()
         rpc = AsyncMock(return_value={"result": header})
         monkeypatch.setattr(_requests, "RPCRequest", rpc)
         for _ in range(2):
             with pytest.raises(Exception) as exc:
-                await resolve_block_number(owner, HASH)
+                await owner._resolve_block_number(HASH)
             assert type(exc.value).__name__ == error
         assert rpc.await_count == 2
 
     asyncio.run(check())
 
 
-def test_shared_header_lookup_survives_one_cancelled_waiter(monkeypatch):
+def test_header_cache_is_scoped_to_each_controller_event_loop(monkeypatch):
+    from unittest.mock import AsyncMock
+
+    from test_gc_batch_contract import _build_controller_for_early_start
+
     from dank_mids import _requests
-    from dank_mids._block import resolve_block_number
+
+    header = {"hash": bytes.fromhex(HASH[2:]), "number": 18000000}
+    rpc = AsyncMock(return_value={"result": header})
+    monkeypatch.setattr(_requests, "RPCRequest", rpc)
 
     async def check():
-        owner = object()
+        owner = _build_controller_for_early_start()
+        assert await owner._resolve_block_number(HASH) == 18000000
+        assert await owner._resolve_block_number(HASH) == 18000000
+
+    asyncio.run(check())
+    asyncio.run(check())
+    assert rpc.await_count == 2
+
+
+def test_shared_header_lookup_survives_one_cancelled_waiter(monkeypatch):
+    from test_gc_batch_contract import _build_controller_for_early_start
+
+    from dank_mids import _requests
+
+    async def check():
+        owner = _build_controller_for_early_start()
         started, release = asyncio.Event(), asyncio.Event()
         calls = 0
 
@@ -100,15 +123,15 @@ def test_shared_header_lookup_survives_one_cancelled_waiter(monkeypatch):
             return {"result": {"hash": bytes.fromhex(HASH[2:]), "number": 18000000}}
 
         monkeypatch.setattr(_requests, "RPCRequest", rpc)
-        first = asyncio.create_task(resolve_block_number(owner, HASH))
-        second = asyncio.create_task(resolve_block_number(owner, HASH))
+        first = asyncio.create_task(owner._resolve_block_number(HASH))
+        second = asyncio.create_task(owner._resolve_block_number(HASH))
         await started.wait()
         first.cancel()
         with pytest.raises(asyncio.CancelledError):
             await first
         release.set()
         assert await second == 18000000
-        assert await resolve_block_number(owner, HASH) == 18000000
+        assert await owner._resolve_block_number(HASH) == 18000000
         assert calls == 1
 
     asyncio.run(check())
@@ -122,11 +145,11 @@ def test_controller_keeps_hash_identity_for_unbatched_calls(monkeypatch):
     from dank_mids import controller as module
 
     async def check():
+        monkeypatch.setattr(module, "resolve_block_number", AsyncMock(return_value=18000000))
         owner = _build_controller_for_early_start()
         target = "0x0000000000000000000000000000000000000002"
         tx = {"to": target, "data": "0x12345678"}
         hash_block = {"blockHash": HASH, "requireCanonical": True}
-        monkeypatch.setattr(module, "resolve_block_number", AsyncMock(return_value=18000000))
         from unittest.mock import Mock
 
         class Request:

@@ -577,6 +577,7 @@ typedef struct {
     uint32_t bitmap;
     PyObject *_pending_rpc_calls;
     PyObject *m__loop;
+    PyObject *m__resolve_block_number;
     PyObject *_w3;
     CPyTagged _max_jsonrpc_batch_size;
     PyObject *_sync_w3;

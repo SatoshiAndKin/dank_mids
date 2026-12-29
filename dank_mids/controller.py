@@ -1,12 +1,13 @@
 from asyncio import CancelledError, Future, get_running_loop, wait
 from collections import defaultdict
 from collections.abc import Iterable, Sequence
-from functools import lru_cache
+from functools import lru_cache, partial
 from logging import getLogger
 from typing import Any, DefaultDict, Final, Literal, cast, final
 
 import a_sync
 import eth_retry
+from async_lru import alru_cache
 from cchecksum import to_checksum_address
 from eth_typing import BlockNumber, ChecksumAddress, HexStr
 from evmspec.data import ChainId
@@ -106,6 +107,10 @@ class DankMiddlewareController:
         logger.info("Dank Middleware initializing... Strap on your rocket boots...")
 
         self._loop: Final = get_running_loop()
+        # Async caches belong to the controller's event loop.
+        self._resolve_block_number: Final = alru_cache(maxsize=1024)(
+            partial(resolve_block_number, self)
+        )
 
         self.w3: Final[Web3] = w3
         """The Web3 instance used to make rpc requests."""
@@ -255,7 +260,7 @@ class DankMiddlewareController:
                     else:
                         block_hash, canonical = validate_hash_selector(block)
                         block = HashBlock(
-                            block_hash, canonical, await resolve_block_number(self, block_hash)
+                            block_hash, canonical, await self._resolve_block_number(block_hash)
                         )
                 params = tx, block
                 async with self.eth_call_semaphores[block]:

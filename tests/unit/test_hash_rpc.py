@@ -104,11 +104,10 @@ def test_native_batcher_preserves_hashes_and_canonical_requirement():
             for h, canonical in ((HASH, True), (OTHER, True), (HASH, False))
         ]
         if calls_per_group == 200:
-            from dank_mids._block import resolve_block_number
             from dank_mids.helpers._controllers import get_controller_for_async_w3
 
             owner = get_controller_for_async_w3(w3)
-            await asyncio.gather(*(resolve_block_number(owner, h) for h in (HASH, OTHER)))
+            await asyncio.gather(*(owner._resolve_block_number(h) for h in (HASH, OTHER)))
         posts.clear()
         callers = [
             asyncio.create_task(w3.eth.call({"to": TOKEN, "data": "0x12345678"}, block))
