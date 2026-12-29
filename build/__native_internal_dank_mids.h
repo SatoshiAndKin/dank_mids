@@ -7,7 +7,7 @@
 int CPyGlobalsInit(void);
 
 extern CPyModuleLockAPI *CPyModuleLockAPI_dank_mids;
-extern PyObject *CPyStatics[1570];
+extern PyObject *CPyStatics[1574];
 extern const char * const CPyLit_Str[];
 extern const char * const CPyLit_Bytes[];
 extern const char * const CPyLit_Int[];
@@ -238,6 +238,7 @@ extern CPyModuleCache CPyModule_dank_mids___controller;
 extern PyObject *CPyStatic_controller___globals;
 extern CPyModuleCache CPyModule_collections;
 extern CPyModuleCache CPyModule_eth_retry;
+extern CPyModuleCache CPyModule_async_lru;
 extern CPyModuleCache CPyModule_cchecksum;
 extern CPyModuleCache CPyModule_librt___time;
 extern CPyModuleCache CPyModule_multicall___multicall;

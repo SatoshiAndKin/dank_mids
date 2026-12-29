@@ -3,7 +3,6 @@
 from dataclasses import dataclass
 from typing import TYPE_CHECKING, TypeAlias
 
-from async_lru import alru_cache
 from web3.exceptions import BlockNotFound
 from web3.types import BlockIdentifier, RPCEndpoint
 
@@ -49,9 +48,8 @@ def validate_hash_selector(block: dict[str, object]) -> tuple[str, bool]:
     return value.lower(), canonical
 
 
-@alru_cache(maxsize=1024)
 async def resolve_block_number(controller: "DankMiddlewareController", block_hash: str) -> int:
-    """Share immutable header metadata while preserving hash identity for calls."""
+    """Fetch the height for a verified block hash."""
     from dank_mids._requests import RPCRequest
     from dank_mids._web3.method import _raise_dank_error_response
 
