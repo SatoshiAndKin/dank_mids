@@ -84,6 +84,27 @@ def test_missing_or_mismatched_header_is_never_cached(monkeypatch, header, error
     asyncio.run(check())
 
 
+def test_header_cache_is_scoped_to_each_controller_event_loop(monkeypatch):
+    from unittest.mock import AsyncMock
+
+    from test_gc_batch_contract import _build_controller_for_early_start
+
+    from dank_mids import _requests
+
+    header = {"hash": bytes.fromhex(HASH[2:]), "number": 18000000}
+    rpc = AsyncMock(return_value={"result": header})
+    monkeypatch.setattr(_requests, "RPCRequest", rpc)
+
+    async def check():
+        owner = _build_controller_for_early_start()
+        assert await owner._resolve_block_number(HASH) == 18000000
+        assert await owner._resolve_block_number(HASH) == 18000000
+
+    asyncio.run(check())
+    asyncio.run(check())
+    assert rpc.await_count == 2
+
+
 def test_shared_header_lookup_survives_one_cancelled_waiter(monkeypatch):
     from test_gc_batch_contract import _build_controller_for_early_start
 
