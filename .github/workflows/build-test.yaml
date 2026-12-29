@@ -118,6 +118,12 @@ jobs:
           name: compiled-${{ matrix.os }}-py${{ matrix.pyversion }}
           path: compiled-artifacts
           if-no-files-found: error
+      # ckzg 2.1.8 has no CPython 3.15 Windows wheel. Its build.bat needs ml64 and lib.
+      - name: Set up MSVC for the Windows 3.15 test dependencies
+        if: runner.os == 'Windows' && matrix.pyversion == '3.15'
+        uses: ilammy/msvc-dev-cmd@0b201ec74fa43914dc39ae48a89fd1d8cb592756 # v1.13.0
+        with:
+          arch: x64
       - name: Install dependencies
         run: uv sync --locked --group dev --no-install-project
         shell: bash
